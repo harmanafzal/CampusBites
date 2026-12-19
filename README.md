@@ -37,7 +37,9 @@ CampusBites is an Android application designed for college students to view the 
 4. Run the application on an Android device or emulator.
 
 ## Developer
-- Name: Harmain Afzal
+- Name: Harman Afzal
+- Roll no: 113BSCS/24-349
 - Project: Mobile Application Development
 - Course: CDE-315
 - Project Title: CampusBites
+  
