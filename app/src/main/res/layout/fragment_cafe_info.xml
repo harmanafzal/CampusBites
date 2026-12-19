@@ -1,14 +1,110 @@
 <?xml version="1.0" encoding="utf-8"?>
-<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:tools="http://schemas.android.com/tools"
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    tools:context=".CafeInfoFragment">
+    android:background="#FFF8F0">
 
-    <!-- TODO: Update blank fragment layout -->
-    <TextView
+    <LinearLayout
         android:layout_width="match_parent"
-        android:layout_height="match_parent"
-        android:text="@string/hello_blank_fragment" />
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
 
-</FrameLayout>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="About Our Cafe"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:textColor="#6D3B1E"
+            android:gravity="center"
+            android:layout_marginBottom="25dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="CampusBites Cafeteria"
+            android:textSize="21sp"
+            android:textStyle="bold"
+            android:textColor="#6D3B1E" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Fresh Food, Happy Mood! Enjoy delicious and fresh meals at affordable prices."
+            android:textSize="16sp"
+            android:textColor="#333333"
+            android:layout_marginTop="10dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Opening Hours"
+            android:textSize="19sp"
+            android:textStyle="bold"
+            android:textColor="#6D3B1E"
+            android:layout_marginTop="25dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Monday - Saturday: 8:00 AM - 5:00 PM\nSunday: Closed"
+            android:textSize="16sp"
+            android:textColor="#333333"
+            android:layout_marginTop="8dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Campus Location"
+            android:textSize="19sp"
+            android:textStyle="bold"
+            android:textColor="#6D3B1E"
+            android:layout_marginTop="25dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="College Campus, Cafeteria Block"
+            android:textSize="16sp"
+            android:textColor="#333333"
+            android:layout_marginTop="8dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Today's Special"
+            android:textSize="19sp"
+            android:textStyle="bold"
+            android:textColor="#6D3B1E"
+            android:layout_marginTop="25dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Special Chicken Biryani - Rs. 250"
+            android:textSize="16sp"
+            android:textColor="#333333"
+            android:layout_marginTop="8dp" />
+
+        <Button
+            android:id="@+id/btnCallCafe"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Call Cafeteria"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#6D3B1E"
+            android:layout_marginTop="30dp" />
+
+        <Button
+            android:id="@+id/btnSocialPage"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Visit Our Social Media Page"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#A65D35"
+            android:layout_marginTop="12dp" />
+
+    </LinearLayout>
+
+</ScrollView>
