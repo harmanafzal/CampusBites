@@ -1,6 +1,9 @@
 package com.example.campusbites;
 
 import android.os.Bundle;
+import android.app.NotificationChannel;
+import android.app.NotificationManager;
+import android.os.Build;
 
 import androidx.activity.EdgeToEdge;
 import androidx.appcompat.app.AppCompatActivity;
@@ -21,6 +24,8 @@ public class MainActivity extends AppCompatActivity {
 
         EdgeToEdge.enable(this);
         setContentView(R.layout.activity_main);
+
+        createNotificationChannel();
 
         ViewCompat.setOnApplyWindowInsetsListener(
                 findViewById(R.id.main), (v, insets) -> {
@@ -69,6 +74,27 @@ public class MainActivity extends AppCompatActivity {
 
             return false;
         });
+    }
+
+    // Create Notification Channel
+    private void createNotificationChannel() {
+
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
+
+            NotificationChannel channel = new NotificationChannel(
+                    "campusbites_channel",
+                    "CampusBites Orders",
+                    NotificationManager.IMPORTANCE_DEFAULT
+            );
+
+            channel.setDescription(
+                    "Notifications for cafeteria orders");
+
+            NotificationManager manager =
+                    getSystemService(NotificationManager.class);
+
+            manager.createNotificationChannel(channel);
+        }
     }
 
     private void loadFragment(Fragment fragment) {
